@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Derivadas</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.10.0/math.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <div class="container">
+      <header>
+        <h1>Calculadora de Derivadas</h1>
+        <p>Desarrollado por Ivan Peñaherrera</p>
+      </header>
+        <div class="instrucciones">
+            <p><i class="fa-solid fa-circle-info"></i> Ejemplos válidos:</p>
+            <ul>
+                <li>Polinomios: <code>4x^3 + 2x^2 - 5x + 7</code></li>
+                <li>Fracciones: <code>(x^2 + 1)/(x - 3)</code></li>
+                <li>Raíces: <code>sqrt(x)</code></li>
+                <li>Trigonométricas: <code>sin(x)</code>, <code>cos(x)</code></li>
+                <li>Exponenciales: <code>e^x</code>, <code>2^x</code></li>
+                <li>Logaritmos: <code>log(x)</code>, <code>log(x, 2)</code></li>
+            </ul>
+        </div>
+
+        <div class="calculator">
+            <label for="funcion">✏️ Función a derivar:</label>
+            <input type="text" id="funcion" placeholder="Ej: 4*x^3 + 2*x^2 - 5*x + 7">
+
+            <label for="orden">Orden de la derivada:</label>
+            <input type="number" id="orden" value="1" min="1">
+
+            <button onclick="derivar()">Calcular Derivada</button>
+            <button onclick="descargarPDF()">Descargar PDF</button>
+        </div>
+
+        <div class="result">
+            <h2>Resultado:</h2>
+            <pre id="resultado"></pre>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html
